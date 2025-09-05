@@ -1,7 +1,7 @@
 public class calculator {
     public static void main(String[] args) {
         java.util.Scanner sc = new java.util.Scanner(System.in);
-        System.out.println("===Calculadora v1===");
+        System.out.println("===Calculadora 2025===");
         boolean run = true;
         while(run) {
             System.out.println("1) Suma");
