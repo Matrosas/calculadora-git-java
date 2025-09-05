@@ -22,7 +22,7 @@ public class calculator {
             if (op == 1) {
                 System.out.println("Resultado: " + (a + b));
             }else if (op == 2) {
-                System.out.println("Resultados: " +(a-b));
+                System.out.println("Resultado: " + (a - b));
             }else {
                 System.out.println("Opción inválida");
             }
