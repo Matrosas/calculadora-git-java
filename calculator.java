@@ -4,8 +4,8 @@ public class calculator {
         System.out.println("===Calculadora v1===");
         boolean run = true;
         while(run) {
-            System.out.println("1) Sumar");
-            System.out.println("2) Restar");
+            System.out.println("1) Suma");
+            System.out.println("2) Resta");
             System.out.println("0) Salir");
             System.out.print("Opción: ");
             int op = sc.nextInt();
@@ -20,7 +20,7 @@ public class calculator {
             double b = sc.nextDouble();
 
             if (op == 1) {
-                System.out.println("Resultados: " +(a+b));
+                System.out.println("Resultado: " + (a + b));
             }else if (op == 2) {
                 System.out.println("Resultados: " +(a-b));
             }else {
