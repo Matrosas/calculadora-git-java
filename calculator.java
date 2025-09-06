@@ -1,33 +1,59 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+
 public class calculator {
     public static void main(String[] args) {
-        java.util.Scanner sc = new java.util.Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
+        ArrayList<String> historial = new ArrayList<>();
 
-        System.out.println("===Calculadora UTP 2025===");
+        System.out.println("=== Calculadora v2 ===");
         boolean run = true;
-        while(run) {
-            System.out.println("1) Suma");
-            System.out.println("2) Resta");
+        while (run) {
+            System.out.println("\n--- Menú ---");
+            System.out.println("1) Sumar");
+            System.out.println("2) Restar");
+            System.out.println("3) Ver historial");
             System.out.println("0) Salir");
             System.out.print("Opción: ");
             int op = sc.nextInt();
-            
-            if(op == 0) {
-                run = false;
-                break;
+
+            if (op == 0) { 
+                run = false; 
+                break; 
             }
-            System.out.print("a: ");
+
+            if (op == 3) {
+                if (historial.isEmpty()) {
+                    System.out.println("Historial vacío.");
+                } else {
+                    System.out.println("=== Historial ===");
+                    for (String h : historial) {
+                        System.out.println(h);
+                    }
+                }
+                continue;
+            }
+
+            System.out.print("a: "); 
             double a = sc.nextDouble();
-            System.out.print("b: " );
+            System.out.print("b: "); 
             double b = sc.nextDouble();
 
             if (op == 1) {
-                System.out.println("Resultado: " + (a + b));
-            }else if (op == 2) {
-                System.out.println("Resultado: " + (a - b));
-            }else {
+                double res = a + b;
+                System.out.println("Resultado: " + res);
+                historial.add(a + " + " + b + " = " + res);
+            } else if (op == 2) {
+                double res = a - b;
+                System.out.println("Resultado: " + res);
+                historial.add(a + " - " + b + " = " + res);
+            } else {
                 System.out.println("Opción inválida");
             }
         }
         sc.close();
+        System.out.println("Saliendo de la calculadora...");
     }
 }
+
+
